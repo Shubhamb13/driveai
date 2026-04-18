@@ -4,7 +4,7 @@ DriveAI is a single-page car dealership website for a fictional electric car bra
 
 ## Live URL
 
-Add the deployed website URL here after deployment.
+https://driveai-pink.vercel.app/
 
 ## GitHub Repository
 
